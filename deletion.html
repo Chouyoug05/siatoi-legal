@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>Suppression des données</h1>
-  <p class="meta">Dernière mise à jour : 6 novembre 2026 &middot; Version 1.0.1</p>
+  <p class="meta">Dernière mise à jour : 26 novembre 2026 &middot; Version 1.0.4</p>
 
   <p>Siatoi ne crée <strong>aucun compte en ligne</strong>. Tes messages, photos, vidéos et
   publications restent sur ton appareil ; seules quelques données techniques sont envoyées
@@ -26,7 +26,8 @@
   <h2>1. Données stockées sur ton appareil</h2>
   <div class="box">
     <p>Application → <strong>Paramètres → Supprimer mon compte</strong> : efface le profil,
-    les messages, les médias et la base locale.</p>
+    les messages, les médias et la base locale, ainsi que tes documents de présence et
+    d'installation chez Firebase.</p>
     <p>Ou simplement <strong>désinstaller Siatoi</strong> : toutes les données locales sont
     supprimées avec l'application.</p>
   </div>
@@ -34,12 +35,17 @@
   <h2>2. Données envoyées à Bwitix (Firebase)</h2>
   <p>Concerne uniquement :</p>
   <ul>
-    <li>l'identifiant d'installation (<code>installId</code>) et la présence (pseudo, rôle,
-      plateforme, version, dernière activité) ;</li>
-    <li>les événements publicitaires (impression, clic) ;</li>
+    <li>la présence (identifiant d'installation, pseudo, rôle, plateforme, version,
+      dernière activité) ;</li>
+    <li>l'installation (identifiant d'installation, plateforme, version, première
+      ouverture) ;</li>
+    <li>les clics publicitaires (identifiant d'installation, pseudo, date) ;</li>
     <li>la position approximative, <strong>si tu l'as activée</strong> ;</li>
-    <li>une éventuelle demande de badge vérifié.</li>
+    <li>le badge vérifié, activé par Bwitix à partir de ton seul identifiant
+      (<code>peerId</code>).</li>
   </ul>
+  <p>Tes messages, groupes, publications, médias et ton numéro ne sont jamais chez
+  Bwitix : ils se suppriment depuis ton appareil (§1).</p>
   <div class="box">
     <p>Écris à <a href="mailto:bwitix@gmail.com?subject=Suppression%20des%20donn%C3%A9es%20-%20Siatoi">bwitix@gmail.com</a>
     avec l'objet <strong>« Suppression des données – Siatoi »</strong>, ou via
@@ -64,7 +70,7 @@
   <hr>
 
   <h1 id="english">Data deletion</h1>
-  <p class="meta">Last updated: November 6, 2026 &middot; Version 1.0.1</p>
+  <p class="meta">Last updated: November 26, 2026 &middot; Version 1.0.4</p>
 
   <p>Siatoi creates <strong>no online account</strong>. Your messages, photos, videos and
   posts stay on your device; only a few technical data points are sent to Firebase (see the
@@ -73,18 +79,22 @@
   <h2>1. Data stored on your device</h2>
   <div class="box">
     <p>App → <strong>Settings → Delete my account</strong>: wipes the profile, messages,
-    media and local database.</p>
+    media and local database, as well as your Firebase presence and installation
+    documents.</p>
     <p>Or simply <strong>uninstall Siatoi</strong>: all local data is removed with the app.</p>
   </div>
 
   <h2>2. Data sent to Bwitix (Firebase)</h2>
   <ul>
-    <li>installation ID (<code>installId</code>) and presence (nickname, role, platform,
-      version, last seen);</li>
-    <li>advertising events (impression, click);</li>
+    <li>presence (installation ID, nickname, role, platform, version, last seen);</li>
+    <li>installation (installation ID, platform, version, first open);</li>
+    <li>ad clicks (installation ID, nickname, date);</li>
     <li>approximate location, <strong>only if you enabled it</strong>;</li>
-    <li>a possible verified badge request.</li>
+    <li>the verified badge, activated by Bwitix from your ID only
+      (<code>peerId</code>).</li>
   </ul>
+  <p>Your messages, groups, posts, media and phone number are never held by Bwitix: delete
+  them from your device (§1).</p>
   <div class="box">
     <p>Email <a href="mailto:bwitix@gmail.com?subject=Data%20deletion%20-%20Siatoi">bwitix@gmail.com</a>
     with the subject <strong>“Data deletion – Siatoi”</strong>, or use
